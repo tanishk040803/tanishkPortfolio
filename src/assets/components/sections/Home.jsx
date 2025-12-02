@@ -13,7 +13,7 @@ export const Home = () => {
 
             {/* Profile Image */}
             <img 
-              src="profile.jpeg"
+              src="/tanishkPortfolio/profile.jpeg"
               alt="Tanishk Katiyar"
               className="w-64 h-64 md:w-80 md:h-80 rounded-full object-cover shadow-2xl relative z-10 hover:scale-105 transition-transform duration-300 ease-in-out"
             />
