@@ -61,10 +61,7 @@ export const Home = () => {
               Hi, I'm Tanishk Katiyar
             </h1>
             <p className="text-gray-400 text-lg mb-8 max-w-lg mx-auto md:mx-0">
-              I'm a passionate Computer Science student focused on problem-solving and full-stack development.
-              I enjoy building clean, functional projects while continuously improving my skills 
-              in C++, DSA, React, and modern web technologies.
-              My goal is to create impactful tech solutions and contribute to innovative teams.
+              Motivated Computer Science student skilled in C++, Python, Data Structures & Algorithms, and Full Stack Development. Strengthened problem-solving abilities through consistent coding practice and real-world project building. Expanding expertise in Generative AI, LLMs, RAG systems, LangChain, and API integration, with hands-on experience developing intelligent applications. Passionate about building impactful software, exploring cutting-edge AI technologies, and contributing to scalable, real-world solutions. Seeking opportunities to learn, grow, and make meaningful contributions to innovative tech projects.
             </p>
 
             <div className="flex justify-center md:justify-start space-x-4">
