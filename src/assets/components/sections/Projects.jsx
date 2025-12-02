@@ -46,10 +46,10 @@ export const Projects = () => {
                             Algorithm Visualizer
                          </h3>
                          <p className="text-gray-400 mb-4">
-                            Built a platform to visualize sorting algorithms (Bubble, Merge, Quick, Heap), graph algorithms (Dijkstra, BFS, DFS), and dynamic programming
+                          An interactive AI chatbot built using Streamlit and LangChain that uses OpenAI’s API to provide real-time conversational responses.
                          </p>
                          <div className="flex flex-wrap gap-2 mb-4">
-                            {["React.JS","TailwindCSS","DSA"].map((tech,key) =>(
+                            {["Pyhton","OpenAI API","Langchain","Streamlit"].map((tech,key) =>(
 
                      <span
                     key={key}
@@ -62,7 +62,7 @@ export const Projects = () => {
                             ))}
                             </div>
                             <div className="flex justify-between items-centre ">
-                              <a href="https://react-landing-page-responsive-five.vercel.app" className="text-blue-400 hover:text-blue-300 transition-colors my-4"> View My Project → </a>
+                              <a href="https://nexaaiagent.streamlit.app" className="text-blue-400 hover:text-blue-300 transition-colors my-4"> View My Project → </a>
 
                             </div>
                          </div>
