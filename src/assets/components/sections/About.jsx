@@ -1,9 +1,16 @@
 import { RevealOnScroll } from "../RevealOnScroll";
 
 export const About = () => {
-  const frontendSkills = ["JavaScript", "React", "Typescript", "TailwindCSS", "Next.js"];
-  const backendSkills = ["Node.js", "Python", "Express.js", "SQL"];
-  const problemSolving = ["Data Structures & Algorithms", "C++", "C"];
+  const frontendSkills = ["JavaScript", "React", "HTML", "TailwindCSS"];
+  const backendSkills = ["Python", "SQL", "Streamlit"];
+  const problemSolving = ["DSA", "C++", "Python","Numpy","Pandas"];
+  const aiSkills = [
+  "Large Language Models (LLMs)",
+  "RAG (Retrieval-Augmented Generation)",
+  "LangChain",
+  "OpenAI API",
+  "Embeddings",
+];
 
   return (
     <section id="about" className="min-h-screen flex items-center justify-center py-20">
@@ -56,6 +63,21 @@ export const About = () => {
                 ))}
               </div>
             </div>
+             {/*AI /LLM SKILLS */}
+            <div className="rounded-xl p-6 hover:-translate-y-1 transition-all text-left">
+              <h3 className="text-xl font-bold mb-4">AI/LLM </h3>
+              <div className="flex flex-wrap gap-2">
+                {aiSkills.map((tech, key) => (
+                  <span
+                    key={key}
+                    className="bg-blue-500/10 text-blue-500 py-1 px-3 rounded-full text-sm hover:bg-blue-500/20 hover:shadow-[0_2px_8px_rgba(59,130,246,0.2)] transition"
+                  >
+                    {tech}
+                  </span>
+                ))}
+              </div>
+            </div>
+
 
             {/* Problem Solving */}
             <div className="rounded-xl p-6 hover:-translate-y-1 transition-all text-left">
@@ -85,7 +107,7 @@ export const About = () => {
               <li>
                 <strong>BTech in Computer Science & Engineering</strong> - Mahatma Gandhi Institute of Management and Technology, Lucknow [2022–2026]
               </li>
-              <li>Relevant Coursework: Data Structures, Web Development, Data Analytics</li>
+              <li>Relevant Coursework: Data Structures, Web Development, AI/ML</li>
             </ul>
           </div>
 
@@ -97,7 +119,7 @@ export const About = () => {
                 <strong>Tata Data Analytics (Generative AI):</strong> Analyzed business datasets to extract insights and create data-driven recommendations using Generative AI and effective prompt engineering.
               </li>
               <li>
-                <strong>Oracle AI for You:</strong> Gained knowledge of AI use cases, ethics, and Oracle's cloud-based AI services.
+                <strong>JP Morgan-Software Eng. Job Simulation :</strong> Simulated real J.P. Morgan workflows using Python, data analysis, and visualization tools.
               </li>
             </ul>
           </div>
